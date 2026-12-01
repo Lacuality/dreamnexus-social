@@ -1,0 +1,13 @@
+Is your research stuck in a PDF? Comment yes or no.
+
+How to turn research into a tool people use: give every reader a route.
+
+A research group at Avans Hogeschool had theory, tools and examples for working across disciplines. Students, teachers, researchers and outside partners each needed something else from it.
+
+So we built TrailTool with them. You pick one of four roles, follow three trails up a mountain, and open the theory and the practice at each torch. What you save goes into a backpack and comes out as a PDF.
+
+It runs in your browser, in Dutch and English. There's nothing to install, and that's on purpose: a link is all you have to send.
+
+TrailTool is by Avans Hogeschool. We designed and built the web app.
+
+#hogeschool #researchimpact #webdesign
