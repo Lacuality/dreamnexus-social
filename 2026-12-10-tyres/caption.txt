@@ -1,0 +1,9 @@
+What do your customers search for most? Comment one word.
+
+Las Llantas sells 1,117 tyres from 18 brands in Colombia. Nobody wants to scroll through that. Most drivers need four.
+
+So the online shop we rebuilt starts with three numbers from the side of the tyre: width, profile, rim. You see only the tyres in that size, with price and stock. Every tyre carries its SAP number, so the shop and the warehouse speak the same language.
+
+If you have a big catalogue, don't show more of it. Ask a better first question.
+
+#onlineshop #webdesign #ecommerce
