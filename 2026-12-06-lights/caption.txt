@@ -1,0 +1,9 @@
+When was your site last updated? Comment the month.
+
+Every window in this city is one security hole found in WordPress sites in 2025. There are 11,334 of them, and 91% were in plugins (Patchstack, State of WordPress Security 2026).
+
+A hole only matters if nobody closes it. So website maintenance is mostly this: install the updates, check the backups, watch for trouble, fix small things while they're still small.
+
+It's boring work, and it's easy to forget for a year. That's why we do it every month.
+
+#wordpress #websitemaintenance #websecurity
