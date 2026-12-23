@@ -1,0 +1,9 @@
+How to fix the old year at the bottom of your website.
+
+Scroll to the very bottom of your homepage. If the year there is old, a new customer may wonder if you're still open.
+
+Typing 2027 works until next January. Ask whoever built your site to make the year automatic. It's one line of code, and then it changes by itself.
+
+Which year does yours say? Comment it.
+
+#websitetips #smallbusiness #webdesign
