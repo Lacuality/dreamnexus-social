@@ -1,0 +1,11 @@
+How to check if your WordPress website needs updates.
+
+1. Log in to WordPress. Under Dashboard, tap Updates. The number is how many updates are waiting.
+2. Make a backup first. Then update your plugins.
+3. Open your site and send yourself a test message through the contact form.
+
+Why plugins? In 2025, 91% of new security holes found in the WordPress world were in plugins (Patchstack, State of WordPress Security 2026).
+
+What number did you see? Comment it.
+
+#wordpress #websitemaintenance #smallbusiness
